@@ -63,17 +63,6 @@ Step by step: [docs/deploy-azure.md](docs/deploy-azure.md).
 
 ## Roadmap
 
-- [x] Docker Compose stack
-- [x] CI: build + Trivy scan
-- [x] MQTT authentication and ACLs
-- [x] CI smoke test (end-to-end)
-- [x] MQTT TLS
-- [x] Push images to a registry from CI (GHCR)
-- [x] Azure infrastructure with Terraform (VNet, NSG, Container Apps, PostgreSQL)
-- [x] Automated deploy from the pipeline (OIDC)
-- [x] Monitoring and alerting (Azure Monitor)
-- [x] Architecture diagram and design decisions (ADRs)
-
 Possible next steps: `terraform plan` on pull requests, Trivy failing the build
 on HIGH/CRITICAL, Azure Container Registry with managed identity, mutual TLS for
 devices, scaling with MQTT shared subscriptions.
